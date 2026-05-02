@@ -66,11 +66,11 @@ android/app/build/outputs/apk/debug/app-debug.apk
 
 ### iPhone
 
-![iPhone Screenshot](screenshot3.png)
+![iPhone Screenshot](snapshot3.png)
 
 ### Web
 
-![Web Screenshot](screenshot2.png)
+![Web Screenshot](snapshot2.png)
 
 ## What I Learned
 
